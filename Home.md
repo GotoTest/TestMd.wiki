@@ -1,1 +1,1 @@
-Welcome to the TestMd wiki!
+[[test|lel-lel]]
